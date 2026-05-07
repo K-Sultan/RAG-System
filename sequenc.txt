@@ -1,0 +1,4 @@
+i choosed document Q&A 
+python , streamlit for ui , chromadb vecotr db
+open ai api key model -> 
+finishing setups
